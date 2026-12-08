@@ -2,7 +2,7 @@
 
 ## Overview
 
-This sample demonstrates data-label customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a hosted Blazor WebAssembly application. The implementation shows how map data labels can be displayed, formatted, and arranged to improve readability when visualizing geographic information. The sample also demonstrates custom label rendering and intelligent label placement techniques that help prevent overlapping labels while maintaining clear presentation of region-specific data.
+This sample demonstrates data-label customization using the Syncfusion [Blazor Maps](https://www.syncfusion.com/blazor-components/blazor-map) component in a Blazor WebAssembly application. The implementation shows how map data labels can be displayed, formatted, and arranged to improve readability when visualizing geographic information. The sample also demonstrates custom label rendering and intelligent label placement techniques that help prevent overlapping labels while maintaining clear presentation of region-specific data.
 
 **Examples**: https://blazor.syncfusion.com/demos/maps/data-labels?theme=bootstrap5
 
@@ -17,7 +17,7 @@ This sample demonstrates data-label customization using the Syncfusion [Blazor M
 - Uses map data labels to present shape-specific information directly on the map surface.
 - Demonstrates geographic visualization enhanced through label placement and formatting.
 - Shows label-based data presentation without requiring tooltip interaction.
-- Uses the implementation hosted in `Client/Pages/Index.razor` as the primary sample page.
+- Uses the implementation hosted in `Pages/Home.razor` as the primary sample page.
 
 ## Prerequisites
 
@@ -31,12 +31,11 @@ This sample demonstrates data-label customization using the Syncfusion [Blazor M
 1. Clone or download this repository.
 2. Open the solution file:
 
-   `CustomDataLabels.sln`
+   `CustomDataLabels.csproj`
 
 3. Restore NuGet packages.
-4. Set the startup project 
-5. Build the solution.
-6. Run the application using `Ctrl+F5`.
+4. Build the project.
+5. Run the application using `Ctrl+F5`.
 
 **Visual Studio Code**
 
